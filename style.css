@@ -1,0 +1,136 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(to right, #0f0f2d, #1b1b38);
+  color: white;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+.logo span {
+  color: #4a5cff;
+}
+
+/* LOGIN & CADASTRO */
+.login-body, .cadastro-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.login-box, .cadastro-box {
+  background: #151540;
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+input, select, textarea, button {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+button {
+  background: #4a5cff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #6c7bff;
+}
+
+/* SIDEBAR */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 200px;
+  background: #101030;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.sidebar nav a {
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  margin: 5px 0;
+  transition: 0.3s;
+}
+.sidebar nav a:hover, .sidebar nav a.active {
+  background: #4a5cff;
+}
+.sidebar nav a.logout {
+  color: #ff4a4a;
+}
+
+/* CONTEÚDO */
+.content {
+  margin-left: 220px;
+  padding: 20px;
+}
+.cards {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+.card {
+  flex: 1;
+  background: #1f1f4a;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 18px;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: scale(1.05);
+  background: #2c2c6a;
+}
+
+/* TABELAS */
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1f1f4a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.tabela th, .tabela td {
+  padding: 12px;
+  text-align: center;
+}
+.tabela th {
+  background: #2c2c6a;
+}
+
+/* LISTAS */
+.atividade-list, .mensagem-list {
+  list-style: none;
+  padding: 0;
+}
+.atividade-list li, .mensagem-list li {
+  background: #1f1f4a;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+}
+
+/* PERFIL */
+.perfil-box {
+  background: #1f1f4a;
+  padding: 20px;
+  border-radius: 15px;
+}
